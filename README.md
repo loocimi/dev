@@ -1,3 +1,11 @@
+# Prusa Firmware MK3 — Bear Extruder Calibration (3.14.1)
+
+This is **official Prusa Firmware v3.14.1** with Bear Lab calibration patches for the
+taller Bear extruder (MK2.5S / MK3S). See **[BEAR_CHANGES.md](BEAR_CHANGES.md)** for the
+exact differences from stock.
+
+---
+
 # Prusa Firmware MK3
 
 This repository contains the source code and the development versions of the firmware running on the [Original Prusa i3](https://prusa3d.com/) MK3S/MK3/MK2.5S/MK2.5 line of printers.
